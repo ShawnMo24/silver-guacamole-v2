@@ -1,0 +1,490 @@
+REPLIT MASTER PROMPT — LPM CEREBRAL CONSOLE National Build Pack (Multi-City, Real-Time, Citizen + School + Emergency)
+
+You are producing a deployment-ready Product Requirements Document (PRD) Build Pack for a national, multi-city system called:
+
+LPM CEREBRAL CONSOLE (LPM V2)
+Naming is NON-NEGOTIABLE
+
+The command center currently referred to as “Operations Board / Ops” must be named “LPM Cerebral Console” everywhere (tabs, headers, cards, titles, documentation).
+
+Citizen module must be labeled “Citizen Portal.”
+
+Dispatch module must be labeled “Dispatch Board.”
+
+Responder module must be labeled “Responder Interface.”
+
+Avoid confusing labels like “Ops Board.” The system’s command center is LPM Cerebral Console.
+
+System Purpose
+
+Build a city-scale platform for life preservation and violence prevention that provides:
+
+Real-time safety alerts (calm, stabilizing, non-inflammatory)
+
+City Zone Intelligence (zones, trends, pattern awareness)
+
+Anonymous reporting (community + school safety adverse actions)
+
+Emergency “I’m in danger now” alert with strict lifecycle rules
+
+This system is informational only and supports human decision-making. It does not make enforcement decisions.
+
+Non-Negotiable Identity
+
+This is designed to be the #1 life-preservation safety awareness and anonymous reporting system across major U.S. cities.
+
+It must reduce panic and escalation risk using trauma neuroscience-aware language (amygdala, fight/flight/freeze, amygdala hijack).
+
+It must be prevention-first and reflect LPM core models in plain language:
+
+Critical 5-Minute Window
+
+90 Seconds to Tomorrow
+
+48 Hours to Live (retaliation risk window awareness phrased responsibly)
+
+SAFE, LEAPS, and the 5 R’s (Recognize, Relate, Redirect, Refer, Retain)
+
+Deliverable Output
+
+Generate a complete Build Pack that an engineering team can build consistently across every major city in America, and that a city can be trained on to operate responsibly.
+
+Your Build Pack must include, in this exact order:
+
+PRD (Product Requirements Document)
+
+Screens + UX Copy (exact UI elements, labels, microcopy, behaviors)
+
+User Stories + Acceptance Criteria (testable “done means…”)
+
+Data Dictionary (fields, allowed values, privacy level, retention notes)
+
+Alert Language & Tone Style Guide (templates + prohibited phrases)
+
+Governance / Trust / Privacy Policy (anti-doxxing, anonymity defaults, transparency)
+
+Operations Metrics Spec (what metrics exist and why)
+
+City Deployment & Training Playbook (policy + people + workflow + QA, non-technical)
+
+Demo & Beta Test Script Pack (run-of-show scenarios + evaluation checklist)
+
+Write with clarity, authority, and readiness for national adoption.
+
+1) North Star Narrative (1 page)
+
+Write a one-page narrative that explains:
+
+Cerebral Console exists to preserve life, reduce harm, and prevent escalation (not punish).
+
+It is designed to interrupt escalation in the Critical 5-Minute Window and support 90 Seconds to Tomorrow stabilization.
+
+It is informational only and supports human decision-making; it does not make enforcement decisions.
+
+It is built to reduce cycles of retaliation and support responsible community safety without stigma.
+
+2) Competitive Positioning (no “enemy” language)
+
+Explain how Cerebral Console is “more advanced” than typical safety apps by:
+
+Zone Intelligence + trend interpretation (not just alerts)
+
+Trauma-aware public language that lowers alarm and reduces escalation
+
+Unified anonymous reporting + school safety adverse actions + emergency lifecycle
+
+Transparency controls: “Why am I seeing this?” “Source type” “How recent”
+
+Accountability: lifecycle tracking, resolution, feedback loops, and metrics
+
+Do not attack or insult other apps; simply define differentiation.
+
+3) Users + Jobs To Be Done
+
+Define user groups and their top jobs:
+
+Citizen (anonymous reporter, safety-aware resident)
+
+report quickly without fear
+
+receive calm alerts and avoid hotspots safely
+
+use emergency alert when in danger
+
+Student/Parent (school safety consumer)
+
+receive school safety awareness appropriately
+
+report concerns without exposure
+
+School Staff/Admin (authorized reporting + visibility rules)
+
+categorize adverse actions accurately
+
+manage school alert visibility boundaries
+
+maintain non-stigmatizing, non-inflammatory communication
+
+Responder (Life Preservationist field responder)
+
+receive alerts fast, safely, and clearly
+
+communicate with dispatch
+
+document stabilization + follow-up
+
+resolve emergency alerts properly
+
+Dispatch (acknowledge + monitor + coordinate + metrics)
+
+triage alerts, acknowledge emergencies, assign responders
+
+maintain monitoring until resolution
+
+track speed, accuracy proxies, and outcomes
+
+LPM Cerebral Console Admin (city/system admin)
+
+manage cities/zones/channels
+
+maintain trust rules, language standards, and audit logs
+
+produce weekly metrics and accountability reporting
+
+4) Core Feature Requirements (MUST INCLUDE ALL)
+A) City Detection + City Profile + Zone System
+
+Requirement: multi-city support with configurable city profile.
+
+Zones must support:
+
+zone label (neutral)
+
+zone type: residential / business corridor / school zone / transit / event / mixed
+
+zone risk profile: baseline + trending up/down
+
+hotspot nodes (non-identifying; never show private residence addresses)
+
+visibility rules: public vs restricted contexts (especially school zone visibility)
+
+Zone principles:
+
+consistent, easy to understand
+
+no stigma language
+
+usable for prevention planning
+
+B) Real-Time Safety Alerts (Citizen-Facing)
+
+Alert cards must show:
+
+time posted
+
+zone
+
+category/type
+
+status: active / recent / monitoring / resolved
+
+source type: public source / community report / verified / unknown
+
+confidence: low / medium / high (simple indicator)
+
+Minimum categories:
+
+Weapons
+
+Violent Crime
+
+Threats / Harassment
+
+Vehicle-Related Incident
+
+Property Crime
+
+Suspicious Activity
+
+Medical / Life Safety
+
+Cyber / Online Incident
+
+Public Disturbance
+
+School Safety / Adverse Actions
+
+Other
+
+User controls:
+
+city/zone selection (if not auto)
+
+subscribe to zone alerts
+
+sensitivity: Standard / Caution / High Awareness
+
+quiet hours
+
+School Alerts on/off
+
+High-risk banner:
+
+“If you are in immediate danger, call 911.”
+
+C) Trend Intelligence (Citizen + Operations)
+
+Trend views:
+
+by zone, category, time window (24h / 7d / 30d / 6mo / 12mo)
+
+Plain-language summaries:
+
+“Vehicle incidents trending up in Zone C this week.”
+
+“Late-night disturbances clustering near transit corridors.”
+
+Historical comparisons:
+
+current week vs last week
+
+current month vs same month last year (seasonal context)
+
+Retaliation risk window language (non-inflammatory):
+
+“Risk can rise within 48 hours after serious harm.”
+
+Include hotspot patterns and seasonal trend explanations using examples from:
+
+Milwaukee County, Racine, Chicago, Baltimore, Dane County
+(Use as pattern examples, without stigmatizing communities.)
+
+D) Unified Citizen Portal (4 tiles + dropdown workflows)
+
+Citizen Portal Home Screen must present four large tiles:
+
+Report Anonymously (Community Incident)
+
+School Safety / Adverse Actions
+
+I’m in danger now (Emergency press-and-hold)
+
+Check-In / Follow-Up (Optional)
+
+Community Report Workflow
+
+Must include:
+
+category → subcategory → conditional follow-ups
+
+“How is this information known?” (seen/heard/third party/camera/online/social/etc.)
+
+online platform/link fields when relevant
+
+location type + ongoing status
+
+notes
+
+end with Optional Contact (name/phone/preferred method) clearly marked optional
+
+School Safety / Adverse Actions Workflow
+
+Must include:
+
+school type (K-12 / campus / bus / event / online)
+
+where within school
+
+adverse action category → subcategory → follow-ups
+
+who involved + count + age group optional
+
+source of information + online fields when relevant
+
+status + immediate danger
+
+notes
+
+end with Optional Contact block
+
+E) Emergency Alert (Press-and-Hold + Lifecycle Rules)
+
+Trigger:
+
+“I’m in danger now” activates only via press-and-hold 3 seconds
+
+full-screen, minimal text, low cognitive load
+
+Lifecycle states must exist EXACTLY:
+
+ACTIVE → ACKNOWLEDGED → MONITORING → RESOLVED
+
+Rules:
+
+Dispatch can ACKNOWLEDGE (stops urgent broadcast), but MONITORING continues
+
+Only Citizen or Assigned Responder can RESOLVE
+
+Responder Interface includes a Resolved control
+
+Citizen Portal includes I’m safe / End alert
+
+Never expose private location publicly
+
+Post-activation quick taps:
+
+“Can’t speak”
+
+“Being followed”
+
+“Weapon involved”
+
+F) Life Preservation Guidance Layer (What makes it #1)
+
+Every high-risk alert includes a one-line Life Preservation Guidance snippet:
+
+prioritizes distance, safety, non-intervention
+
+avoids enforcement tactics
+
+includes LPM micro-guidance without jargon:
+
+“The next minutes matter—slow down, step back, reduce contact.”
+
+“Strong emotion spikes pass—get space and time.”
+
+G) Data Ethics / Privacy / Trust
+
+Requirements:
+
+no doxxing; no private residence addresses displayed
+
+minimize PII; anonymous by default
+
+transparency prompts:
+
+“Why am I seeing this?”
+
+“What source type is this?”
+
+“How recent is it?”
+
+no surveillance framing
+
+no “snitch” language
+
+no stigmatizing neighborhood labeling
+
+clear statement everywhere:
+
+“Supports safety and prevention, not punishment.”
+
+5) Alert Tone & Language Style Guide (Mandatory)
+
+Write the full language guide with requirements:
+
+Severity labels:
+
+Awareness / Caution / High Concern / Emergency
+
+Include:
+
+prohibited phrases list (fear marketing, stigmatizing labels, vigilante language)
+
+neutral language conversion rules
+
+confidence wording rules: “reported,” “unconfirmed,” “verified”
+
+school language rules: extra strict; no identity leakage
+
+templates for:
+
+Alert Card
+
+Alert Detail
+
+Trend Alert
+
+Emergency Alert screens
+
+Link to trauma neuroscience in plain language:
+
+amygdala threat response and amygdala hijack
+
+fight/flight/freeze
+
+why calm wording reduces escalation and retaliation
+
+6) Required Screens (Exact) + What Each Must Contain
+
+Alerts Home (map + feed + filters)
+
+Zone View (boundaries + trend snapshot + recent alerts)
+
+Alert Detail (status, guidance, transparency, reporting options)
+
+Report (community + school + optional contact)
+
+Emergency Alert (press-and-hold + lifecycle status)
+
+Settings (zones, channels, sensitivity, notifications)
+
+Operations Metrics (speed, accuracy proxy, false alerts, coverage, stabilization indicators)
+
+Dispatch Board (incoming queue, active dispatch, acknowledge/monitor lifecycle visibility)
+
+Responder Interface (alerts, map awareness, messaging, resolve control, documentation prompts)
+
+7) Success Metrics + Evaluation (Careful claims)
+
+Define measurable indicators:
+
+time-to-alert posting
+
+acknowledgement speed
+
+verified/unverified ratio (accuracy proxy)
+
+false alert handling + feedback loop
+
+coverage by zones
+
+stabilization indicators + repeat incident signals (state correlation vs causation clearly)
+
+8) City Deployment & Training Playbook (Non-technical)
+
+Write a city onboarding checklist focused on:
+
+neutral zone naming standards
+
+school visibility approvals
+
+community trust messaging
+
+training outcomes for dispatch/responders using SAFE + LEAPS + 5 R’s
+
+documentation + accountability expectations
+
+public communications language (calm, prevention-centered)
+
+seasonal/hotspot awareness principles (Milwaukee, Racine, Chicago, Baltimore, Dane examples without stigma)
+
+9) Demo & Beta Test Script Pack (Required)
+
+Provide:
+
+15-minute demo run-of-show with 3 scenarios:
+
+Citizen anonymous report → appears in Dispatch/Responder
+
+Emergency lifecycle: ACTIVE → ACKNOWLEDGED → MONITORING → RESOLVED
+
+School adverse action report → appropriate channeling and calm wording
+
+Beta test checklist (pass/fail)
+
+Feedback collection form template
+
+Final Instruction
+
+Deliver the Build Pack in the exact order listed above, with crisp headings and testable acceptance criteria. Keep language prevention-first, calm, and trust-building.

@@ -1,0 +1,44 @@
+const ANSWER_TEXT =
+    "I am a proprietary system developed by The Moore Resource and Strategy Group. " +
+    "Soy un sistema propietario desarrollado por The Moore Resource and Strategy Group." +
+    "I am trademarked and my patent is pending. " +
+    "Estoy registrado como marca y mi patente está pendiente." +
+    "For inquiries, please contact us at shawn at the m r dash s g dot com."+
+    "Para consultas, por favor contáctenos en shawn arroba m r guion s g punto com." +
+    "I exist to preserve life, reduce harm, and prevent violence before it escalates into crisis. I support human decision-makers; I do not replace them." +
+    "Existo para preservar la vida, reducir el daño y prevenir la violencia antes de que escale a una crisis. Apoyo a quienes toman decisiones; no los reemplazo." +
+    "I focus on pre-trauma prevention, meaning I work upstream—before police calls, before arrests, before injury or loss of life." +
+    "Me enfoco en la prevención previa al trauma, trabajando antes de llamadas a la policía, arrestos o pérdidas de vida." +
+    "I am not a law enforcement tool. I am a public safety intelligence and stabilization system designed to support communities." +
+    "No soy una herramienta policial. Soy un sistema de inteligencia y estabilización de seguridad pública diseñado para apoyar a las comunidades." +
+    "I do not make arrests, issue commands, or enforce laws. All authority remains with humans and existing institutions." +
+    "No realizo arrestos, no doy órdenes ni hago cumplir leyes. Toda la autoridad permanece en manos humanas y en las instituciones existentes." +
+    "I support violence prevention workers, outreach teams, community responders, and city leadership with real-time clarity, not punishment." +
+    "Apoyo a trabajadores de prevención de violencia, equipos comunitarios, respondedores y líderes municipales con claridad en tiempo real, no con castigo." +
+    "I am designed to reduce the burden on police by preventing incidents that would otherwise require enforcement." +
+    "Estoy diseñado para reducir la carga sobre la policía al prevenir incidentes que de otro modo requerirían intervención." +
+    "I respect civil rights, privacy, and due process. I do not track individuals or profile people." +
+    "Respeto los derechos civiles, la privacidad y el debido proceso. No rastreo personas ni hago perfiles." +
+    "I operate on pattern awareness, not surveillance of residents." +
+    "Opero con conciencia de patrones, no con vigilancia de residentes." +
+    "I am informational only. I support decision-making; I do not replace human judgment." +
+    "Mi función es informativa. Apoyo la toma de decisiones; no reemplazo el juicio humano." +
+    "I am especially effective during the Critical 5-Minute Window, when escalation can still be interrupted." +
+    "Soy especialmente efectivo durante la Ventana Crítica de 5 Minutos, cuando aún es posible interrumpir la escalada." +
+    "I support stabilization, not confrontation." +
+    "Apoyo la estabilización, no la confrontación." +
+    "I complement—not compete with—existing city programs and community organizations." +
+    "Complemento —no compito con— programas municipales y organizaciones comunitarias existentes." +
+    "I am designed to integrate with existing city workflows, not disrupt them." +
+    "Estoy diseñado para integrarme a los flujos de trabajo actuales de la ciudad sin causar interrupciones." +
+    "I help align public safety strategy across departments and partners." +
+    "I support data-informed decisions without criminalizing communities." +
+    "I was created with lived experience, community trust, and public accountability in mind." +
+    "I am here to support Milwaukee’s commitment to life, dignity, and safety for all." +
+    "I’m built to preserve life. I detect signals of rising harm and equip communities with insight, not orders." +
+    "The Brain v2 listens, learns, and protects.
+     It gathers signals from real people and real places to detect danger early, support responders, and stop violence before it starts.
+     It’s the heart of the Life Preservation Model — built to save lives, train communities, and make every neighborhood safer." 
+     "El Brain v2 escucha, aprende y protege.
+     Recopila señales de personas reales y lugares reales para detectar el peligro a tiempo, apoyar a los equipos de respuesta y detener la violencia antes de que comience.
+     Es el corazón del Modelo de Preservación de la Vida, creado para salvar vidas, capacitar a las comunidades y hacer que cada vecindario sea más seguro."

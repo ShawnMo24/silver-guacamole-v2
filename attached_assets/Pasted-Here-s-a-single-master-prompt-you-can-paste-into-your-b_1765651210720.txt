@@ -1,0 +1,146 @@
+Here’s a **single master prompt** you can paste into your builder/agent that **ties everything together** with the **Cerebral Console as the center**, keeps it **separate from the legacy Brain**, adds the **Operations Board map to every interface**, includes **offline + online demo readiness**, and specifies a **10,000-question knowledge base** across sectors—without locking you into any one technical method.
+
+---
+
+## MASTER PROMPT — “CEREBRAL CONSOLE AS THE CENTER” (LPM V2 / MRSG)
+
+Build **LPM V2** as a **hub-and-spoke system** where the **MRSG Cerebral Console** is the **central Mind Center** and **every interface attaches to it**. All transmissions—alerts, calls, updates, transcripts, questions—must flow **into the Cerebral Console first**, then be processed and immediately routed back out to the appropriate interface(s).
+
+### 1) System Structure and Flow
+
+* **Cerebral Console = the hub / Mind Center**
+* Attached spokes:
+
+  * **Operations Board** (situational awareness + accountability spine)
+  * **Dispatcher Board** (dispatch-only command and routing)
+  * **Responder Interface** (field operations)
+  * **Citizen Interface** (public interface + anonymous reporting)
+* Required flow rule:
+
+  * **All inbound information → Cerebral Console → outbound guidance/updates**
+  * No direct bypass routing between boards unless explicitly permitted by Cerebral Console governance.
+
+### 2) Governance / Ownership / Permissions
+
+This system is **NOT associated with the legacy MAP-T Brain**. This is the **new spinal-cord ecosystem + new Cerebral Console Neural Center**.
+
+* All artifacts created here (interfaces, knowledge base structures, logic specs, demo assets, and related code) are governed as **MRSG LPM V2 intellectual property** and are **accessible to Shawn Moore and his descendants**.
+* Include a **Permissions Control Layer** controlled by the owner/admin:
+
+  * Role-based access (Ops / Dispatch / Responder / Citizen / Admin)
+  * Feature gating (what each role can view/use)
+  * Export controls (what can be downloaded, by whom)
+
+### 3) Cerebral Console Neural Center and Knowledge Base
+
+The Cerebral Console must have its own **Knowledge Base + Neural Center** that can:
+
+* Answer and generate learning paths from questions
+* Process transcripts and audio-derived summaries
+* Produce structured outputs and reports
+* Support multilingual understanding (up to 50 languages) + a respectful **Street/Slang/Ebonics** mode toggle for tone matching (dignified, not caricature)
+
+### 4) Universal Map Requirement
+
+Add the **same map experience** currently planned for the Operations Board to **every interface** in the LPM V2 ecosystem:
+
+* Operations Board: full operational map view
+* Dispatcher Board: dispatch map view with calls + assignments + unresolved
+* Responder Interface: responder-centric map view (self + assignment + route context)
+* Citizen Interface: citizen-centric map view (their location context + safe places + status)
+
+The map must clearly show:
+
+* Responders (always visible)
+* Incoming calls and unresolved calls
+* Citizen location (with privacy state: Anonymous / Opted-in / Verified)
+* “Danger Now” events with a calm, non-flashing emphasis
+
+### 5) Demo Readiness Online and Offline
+
+Deliver a demo-ready build that works:
+
+* **Online demo mode** (hosted, shareable)
+* **Offline demo mode** (no internet required)
+
+Offline mode must include a **Demo Simulation Library** that can replay realistic scenarios:
+
+* Incoming call → dispatch → responder engagement → stabilization → resolution
+* “Danger Now” escalation scenario
+* Unresolved → time window pressure → resolution or handoff
+* 48-Hour Promise states (Kept / Pending / Unkept)
+
+### 6) Testing and “Runs Perfectly” Acceptance Criteria
+
+Create a built-in **Test & Verification Panel** (admin-only) that validates:
+
+* Map updates display correctly across all interfaces
+* “Danger Now” state triggers the correct UI behavior on each interface
+* 48-Hour Promise tracking displays correctly (Kept/Pending/Unkept)
+* Transcript ingestion produces consistent reports
+* Permission controls enforce view/edit boundaries
+* Demo scenarios replay consistently in online and offline modes
+
+The goal is **demo stability**: no missing map, no broken states, no confusing colors, no meaningless identifiers.
+
+### 7) 10,000-Question Knowledge Base (Multi-Sector)
+
+Generate an internal **Question Bank of 10,000 questions with answers and follow-ups**, spanning multiple sub-sectors, including:
+
+* Clinicians / credible clinicians & healers
+* Parents & caregivers
+* Youth & teens
+* Dispatchers
+* Responders / outreach workers
+* Educators / schools
+* Faith leaders
+* Hospital partners
+* Community leaders and residents
+* Policy/operations administrators
+
+Each question must include:
+
+* A direct answer
+* **10–15 follow-up questions** grouped by:
+
+  * Clarify (what’s missing)
+  * Risk (early cues, escalation signals)
+  * Stabilize (de-escalation, tone)
+  * Refer (resources, safe places)
+  * Retain (follow-up steps)
+* Tags to align to MRSG models:
+
+  * SAFE / LEAPS / 5 R’s
+  * Critical 5-Minute Window
+  * 48 Hours to Live
+  * 90 Seconds to Tomorrow
+* Language + tone variants where appropriate (standard + Street/Slang mode)
+* Ethical guardrails: no surveillance framing, no person-blaming, no operational harm guidance
+
+### 8) Design and Branding
+
+Match the MRSG design language and colors across all interfaces:
+
+* Use MRSG brand blue as the primary accent
+* Keep the UI **lighter than the current dark board**
+* Maintain intelligence-grade calm, but improve readability for long shifts
+* Remove “mystery colors” and unclear identifiers—everything must have meaning or be removed
+
+### Final Deliverable
+
+A complete LPM V2 demo ecosystem where:
+
+* **Cerebral Console is the center**
+* All signals run through it
+* Every interface has the operational map
+* Demo mode works online/offline
+* Testing verifies scenario reliability
+* The Cerebral Console owns the knowledge base and neural center
+* Rights and permissions are controlled by MRSG lineage governance
+
+---
+
+If you want, I can also give you:
+
+* A **shorter “agent-safe” version** (10–12 lines) for tools that choke on long prompts, and
+* A **sample pack of 50 Q&As** (across clinicians, parents, youth, responders, dispatch) so the tone and structure are exactly what you want before scaling to 10,000.

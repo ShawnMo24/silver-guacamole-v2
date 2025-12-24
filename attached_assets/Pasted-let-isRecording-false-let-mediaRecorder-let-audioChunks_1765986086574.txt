@@ -1,0 +1,142 @@
+let isRecording = false;
+let mediaRecorder;
+let audioChunks = [];
+let recognition;
+let emergencyActive = false;
+
+// Unlock code
+const UNLOCK_CODE = "MRSG";
+
+// Setup microphone stream
+async function initMicStream() {
+  const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  mediaRecorder = new MediaRecorder(stream);
+
+  mediaRecorder.ondataavailable = event => {
+    audioChunks.push(event.data);
+  };
+
+  mediaRecorder.onstop = () => {
+    const audioBlob = new Blob(audioChunks, { type: 'audio/webm' });
+    sendEmergencyAudio(audioBlob);
+    audioChunks = [];
+  };
+}
+
+// Start transcription
+function startTranscription() {
+  window.SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  recognition = new SpeechRecognition();
+  recognition.continuous = true;
+  recognition.interimResults = true;
+
+  recognition.onresult = event => {
+    const transcript = Array.from(event.results)
+      .map(result => result[0].transcript)
+      .join('');
+    
+    sendEmergencyTranscript(transcript);
+
+    if (transcript.includes(UNLOCK_CODE)) {
+      stopEmergency();
+    }
+  };
+
+  recognition.start();
+}
+
+// Triggered when red button is held for 3 seconds
+function activateEmergencyMode() {
+  if (emergencyActive) return;
+  emergencyActive = true;
+
+  document.body.style.backgroundColor = "black";
+  document.body.innerHTML = ""; // clear screen for stealth
+
+  initMicStream().then(() => {
+    mediaRecorder.start();
+    startTranscription();
+  });
+
+  // Keep recording every 15 seconds
+  setInterval(() => {
+    if (isRecording && mediaRecorder && mediaRecorder.state === "recording") {
+      mediaRecorder.stop();
+      mediaRecorder.start();
+    }
+  }, 15000);
+}
+
+// Send transcript to backend
+function sendEmergencyTranscript(text) {
+  fetch("/emergency/dispatch", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      type: "transcript",
+      message: text,
+      timestamp: new Date().toISOString()
+    })
+  });
+
+  fetch("/emergency/911", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      type: "transcript",
+      message: text,
+      timestamp: new Date().toISOString()
+    })
+  });
+}
+
+// Send audio blob to backend
+function sendEmergencyAudio(audioBlob) {
+  const formData = new FormData();
+  formData.append("audio", audioBlob, "recording.webm");
+
+  fetch("/emergency/dispatch", {
+    method: "POST",
+    body: formData
+  });
+
+  fetch("/emergency/911", {
+    method: "POST",
+    body: formData
+  });
+}
+
+// Stop everything
+function stopEmergency() {
+  emergencyActive = false;
+  if (mediaRecorder && mediaRecorder.state !== "inactive") mediaRecorder.stop();
+  if (recognition) recognition.stop();
+
+  alert("🛑 Emergency mode stopped.");
+  location.reload(); // reset UI
+}
+
+// Setup button listener
+const dangerButton = document.getElementById("danger-button");
+
+if (dangerButton) {
+  let pressTimer;
+
+  dangerButton.addEventListener("mousedown", () => {
+    pressTimer = setTimeout(() => {
+      activateEmergencyMode();
+    }, 3000);
+  });
+
+  dangerButton.addEventListener("mouseup", () => {
+    clearTimeout(pressTimer);
+  });
+
+  dangerButton.addEventListener("mouseleave", () => {
+    clearTimeout(pressTimer);
+  });
+}

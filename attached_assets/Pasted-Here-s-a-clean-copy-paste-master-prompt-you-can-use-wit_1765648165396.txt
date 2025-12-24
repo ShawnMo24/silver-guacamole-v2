@@ -1,0 +1,79 @@
+Here’s a clean **copy-paste master prompt** you can use with Replit Agent / a designer / a contractor. It keeps the **spinal-cord boundary**, makes the Dispatcher Board **match the Operations Board**, and frames the upload/download button as a **data transfer panel** (not brain logic).
+
+---
+
+## MASTER PROMPT — LPM V2 DISPATCHER BOARD (MATCHES OPERATIONS BOARD)
+
+Create a **Dispatcher Board** for **LPM V2** under **The Moore Resource & Strategy Group (MRSG)**.
+
+### Visual Requirement
+
+The **Dispatcher Board must look exactly like the LPM V2 Operations Board** (same layout language, typography, spacing, panel styling, micro-controls, and overall futuristic intelligence aesthetic).
+However, its purpose is **strictly dispatch** — not analysis, not decision-making, not “brain” logic.
+
+### Purpose & Scope
+
+This Dispatcher Board is a **dispatch-only command interface** that:
+
+* Receives **alerts** and **calls**
+* Displays **incoming / active / unresolved** dispatch items
+* Assigns and routes items to **responders in the field**
+* Supports **direct two-way communication** with field responders (dispatcher ↔ responder)
+* Provides a calm, clear workflow for high-pressure moments
+
+This is part of the **new spinal cord** and is **not part of the brain**.
+
+### Governance & Ownership Boundary
+
+Treat the Dispatcher Board as **spinal-cord code**:
+
+* All Dispatcher Board code and all spinal-cord related code created here is **accessible to Shawn Moore and his descendants**
+* This work is not “brain code”
+* A separate “mind center” will be developed later to attach to the spinal cord and Dispatcher Board
+* Do not embed or simulate a brain engine; do not place analytics or decision logic inside this Dispatcher Board
+
+### Core Functional Panels (UI Shell + Workflow)
+
+Build a clean dispatch workflow UI that includes:
+
+* **Incoming Alerts / Calls queue**
+* **Active Dispatch queue**
+* **Unresolved / Stalled queue**
+* **Responder availability roster** (ready / engaged / unavailable)
+* **Dispatch actions** using micro-controls (no bulky buttons)
+* A calm “Danger Now” state presentation that:
+
+  * Highlights the incident without flashing
+  * Pins the highest urgency item to the top
+  * Shows a Critical 5-Minute Window timer indicator
+  * Emphasizes tone control and clarity
+
+### Micro-Control Philosophy
+
+No large, crowded buttons. Use:
+
+* Small pill toggles
+* Icon-first controls with hover labels
+* Contextual actions that appear only when needed
+
+### Color & Readability
+
+Use a **lighter intelligence-grade theme** (not overly dark).
+Integrate **MRSG brand blue** as the primary accent.
+Reserve red/amber/green only for meaning-driven urgency and stabilization.
+
+### Operations Board Data Transfer Control
+
+On the **Operations Board**, add a discreet “Data Transfer” control (micro-button or icon) that opens a panel allowing:
+
+* **Upload** of dispatch/responder/citizen board data packages into the Operations Board record
+* **Download** of approved data packages from the Operations Board for sharing/export
+  This must be designed as a clean, accountable transfer workflow (auditable), without embedding brain logic.
+
+### Final Instruction
+
+This Dispatcher Board should feel like **the greatest dispatch board ever made**: calm, fast, readable, trauma-aware, and built for life-preservation under pressure — while remaining strictly dispatch-only and separated from any protected brain logic.
+
+---
+
+If you want, I can also write a **shorter “agent prompt” version** (3–5 lines) and a **“designer brief” version** (visual-only) so you can use whichever tool you’re in.

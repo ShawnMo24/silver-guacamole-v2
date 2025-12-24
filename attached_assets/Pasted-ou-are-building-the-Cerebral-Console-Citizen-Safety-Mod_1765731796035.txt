@@ -1,0 +1,217 @@
+ou are building the Cerebral Console — Citizen Safety Module (NOT MAP-T Brain). This is a prevention-first support system designed for speed, safety, and minimal typing. The Citizen experience must be usable under stress and usable by a child.
+
+1) Fix the Citizen Portal “Need Help Now” emergency flow
+
+Set the emergency activation hold time to 3 seconds.
+
+On successful hold: confirm silently (no loud sound) and immediately enter Black & Silent Mode.
+
+Black & Silent Mode: the citizen’s phone screen goes fully black for 30 seconds, with no bright UI. (Optional: a tiny “dot” indicator only.)
+
+After 30 seconds show two large buttons:
+
+KEEP SCREEN DARK (30 MORE SECONDS)
+
+I’M SAFE ENOUGH FOR 3 QUICK TAPS
+
+If “3 quick taps” is selected, show exactly 3 tap-only steps (no typing required):
+
+Tap 1: What’s happening? (chips)
+
+Argument escalating
+
+Fight starting / crowd forming
+
+Weapon seen
+
+Threats being made
+
+Home situation (domestic)
+
+Mental health crisis
+
+Someone being followed / cornered
+
+Car conflict / road rage
+
+Group conflict / retaliation risk
+
+Not sure — I just need help
+
+Tap 2: Where?
+
+Use my location
+
+Drop pin on map
+
+Near a business
+
+At an intersection
+
+Can’t share location
+
+Tap 3: How should help reach you?
+
+Text only (silent)
+
+Call
+
+No contact (stay anonymous)
+
+Citizen Portal home tile text must match:
+
+“I Need Help Now”
+
+Subtext: “Press and hold for 3 seconds”
+
+Add a safety sub-line: “Screen will go dark for safety.”
+
+2) Replace typing with guided dropdowns/chips in Citizen reporting
+
+Typing must be optional and never required. Use dropdowns/chips that guide the citizen.
+
+Report Anonymously must include:
+
+What are you noticing? (chips grouped)
+
+Raised voices / yelling
+
+Aggressive body language (pacing, posturing)
+
+People circling / crowd gathering
+
+Someone trying to leave but blocked
+
+Pride conflict / disrespect
+
+Recording / taunting / goading
+
+Drunk/high and getting loud
+
+Weapon seen
+
+Weapon mentioned
+
+Someone left saying they’ll return
+
+Car waiting / circling
+
+Two groups posturing
+
+People calling others to pull up
+
+After a shooting / funeral / vigil tension
+
+Repeat problem location
+
+When? (chips)
+
+Right now
+
+Today
+
+Ongoing pattern
+
+Where? MUST include a map option:
+
+Use my location
+
+Drop a pin
+
+Search address/landmark
+
+No location — pattern only
+
+3) Add Support Type “D” with Police included
+
+In the reporting flow, add “What kind of support is needed?” (chips):
+
+Responder presence
+
+Mediation / calm-down
+
+Wellness support
+
+Family support
+
+Medical help already needed
+
+Just documenting risk
+
+Police
+
+If Police is selected, show a second picker:
+
+Immediate danger / crime in progress (Call 911)
+
+Non-emergency police report
+
+Safety standby (officers present)
+
+4) School Safety Report must be tap-first and structured
+
+School Name: searchable dropdown.
+
+Concern type (chips):
+
+Weapon concern
+
+Direct threat made
+
+Fight being planned
+
+Someone not allowed on campus
+
+Pickup/parking lot conflict
+
+Bullying / harassment
+
+Student being followed
+
+Student afraid to go home
+
+Online threat / social media escalation
+
+Mental health crisis
+
+Runaway / missing youth concern
+
+Where on campus (dropdown):
+
+Hallway, Bathroom, Cafeteria, Classroom, Gym, Entrance, Bus stop, Parking lot, Off-campus near school, Online
+
+When (chips): Right now / Today / Tomorrow / Ongoing
+
+Optional: voice note button (safer than typing)
+
+5) Must feed the existing Responder/Dispatcher view clean, structured alerts
+
+Ensure every citizen submission creates a structured “alert/event” so the existing Responder map + Active Alerts list can display:
+
+event type (Emergency / Anonymous / School)
+
+time
+
+location (if provided)
+
+selected chips
+
+requested support type (including Police subtype if selected)
+
+status lifecycle: Created → Triaged → Dispatched → Resolved → Follow-up
+
+Acceptance checks (must pass)
+
+Emergency hold (3 seconds) triggers black screen (30 seconds) every time.
+
+Citizen can submit Emergency triage with no typing.
+
+Anonymous report can be submitted with no typing and includes map pin / use location / address search.
+
+“Support needed” includes Police with the 3 sub-options.
+
+Submissions appear as structured alerts in the existing Responder/Active Alerts UI.
+
+Do not add punitive language. Keep it support-focused and calming.
+
+PROMPT END

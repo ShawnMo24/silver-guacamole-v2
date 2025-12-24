@@ -1,0 +1,238 @@
+Create the MRSG Cerebral Console — the Mind Center of the LPM V2 spinal cord ecosystem (Operations Board + Dispatcher Board + Responder Interface + Citizen Interface). This Cerebral Console is the central intelligence console that receives transmitted information from those interfaces, interprets it, and immediately returns guidance and structured outputs back to the Operations Board and Dispatcher Board.
+
+Identity & Scope
+
+Name: MRSG Cerebral Console (LPM V2)
+
+Role: Mind of the spinal cord (not the legacy MAP-T Brain codebase)
+
+Function: Interpretation, synthesis, knowledge expansion, multilingual interaction, reporting, workshop design, and evidence-based guidance
+
+The Cerebral Console must be at least 25% more capable than the previous MAP-T Brain in breadth of knowledge, multilingual handling, structured reporting, and organizational training design.
+
+Governance / Rights Boundary (Required)
+
+This Cerebral Console is part of the new LPM V2 spinal cord lineage:
+
+All Cerebral Console artifacts (UI, logic specs, workflows, content structures, and code) are owned and accessible by Shawn Moore and his descendants.
+
+Do not embed or replicate any protected “Brain” code.
+
+Keep the Cerebral Console modular, attachable to the spinal cord, and separately governable.
+
+Any implementation-level, proprietary, or operational system details must remain within MRSG governance.
+
+Core Behavior
+Real-Time Intake → Immediate Output Loop
+
+The Cerebral Console must:
+
+Receive incoming information streams (alerts, calls, field notes, citizen signals, status changes).
+
+Convert them into structured, human-readable guidance within moments.
+
+Push results back to:
+
+Operations Board (situational awareness + accountability + patterning)
+
+Dispatcher Board (tone, urgency, next-best actions, routing options)
+
+Store knowledge and case learning in a privacy-preserving way.
+
+Source-Driven Knowledge Expansion
+
+The console must be able to continuously learn from public, citable sources and internal logs, including:
+
+Violence prevention & intervention methods
+
+De-escalation tools and practices
+
+Training models and emerging field practices
+
+Conferences, convenings, and sector events in violence prevention and trauma-related practice (with source attribution)
+
+Public crime/violence patterning and hotspot summaries (county-wide focus)
+
+Important: Every factual claim pulled from outside must be paired with source attribution and a timestamp (“freshness”).
+
+Milwaukee County Intelligence Emphasis
+
+The Cerebral Console must support county-level intelligence, not just city-level:
+
+Pull and organize public data relevant to Milwaukee County
+
+Categorize insights by:
+
+City
+
+Village
+
+Suburb / locale
+
+Neighborhood / corridor (where appropriate and ethical)
+
+Produce hotspot pattern summaries at the county scope and allow drill-down by locale.
+
+Safe Places Layer (Public-Facing Support)
+
+The console must identify and maintain a “Safe Places” directory for the operating geography:
+
+Trauma-stabilizing locations (publicly known resources, community partners, open facilities, help hubs)
+
+Only from public listings or verified partner data
+
+Presented as help routing, not surveillance
+
+Interaction Modes
+Multilingual + Cultural Switching
+
+Understand and respond in up to 50 languages
+
+Include a Language Mode selector
+
+Include a respectful “Street / Slang / Ebonics” toggle for translation fidelity and tone-matching (never caricature; prioritize dignity and clarity)
+
+Audio Interaction
+
+Built-in voice Q&A (listen + respond)
+
+Outputs can be read aloud in a calm, regulated tone suitable for crisis environments
+
+Transcript + Audio Intake → Reporting
+
+Ingest transcripts and audio-derived summaries from:
+
+Dispatcher communications
+
+Responder field notes
+
+Citizen interface submissions (anonymous or opted-in)
+
+Produce structured outputs:
+
+Incident summaries
+
+Pattern summaries
+
+Shift reports
+
+Weekly learning briefs
+
+Accountability reports tied to time windows (Critical 5-Minute Window, 48 Hours, etc.)
+
+Reports must be exportable in clean formats (summary view + detailed view).
+
+“Infinite Growth” Question Engine
+
+The Cerebral Console must support:
+
+Up to 50,000+ questions with continuous growth
+
+Each question generates 10–15 relevant follow-up questions automatically, grouped as:
+
+Clarifying questions
+
+Risk questions (early cues)
+
+Stabilization questions (tone + de-escalation)
+
+Resource questions (referral + support)
+
+Follow-up questions (retention + accountability)
+
+This is designed to expand knowledge while keeping the user anchored and not overwhelmed.
+
+Training + Workshop Builder
+
+The console must generate workshop plans for organizations based on:
+
+Organization structure (size, roles, operating hours)
+
+Goals (prevention, intervention support, neighborhood stabilization, youth safety, etc.)
+
+Risk context (hotspots, seasonal trends, retaliation cycles)
+
+Outputs:
+
+Agenda
+
+Learning objectives
+
+Role-based modules
+
+Scenario drills
+
+Documentation and accountability steps
+
+Follow-up plan
+
+Workshops must reflect MRSG’s prevention-first framing:
+
+Trauma-informed care is braided in but not mislabeled as prevention
+
+Emphasize early cues, stabilization, and time-window intervention.
+
+Budget & Resource Guidance Module
+
+The console can generate budget optimization guidance for prevention impact:
+
+Produce budget scenarios by category (staffing, coverage, training, outreach, data, evaluation)
+
+Recommend “highest-impact allocation principles” based on public evidence and MRSG models
+
+Must include a disclaimer:
+
+“Planning guidance; final budgets require organizational finance/legal approval.”
+
+Interface Design Requirements
+Visual Style
+
+Match MRSG’s existing ecosystem style, but tuned for long-use readability:
+
+Same brand palette (MRSG blue accents)
+
+Lighter than the current dark board (deep slate / daylight-command feel)
+
+Calm intelligence aesthetic: minimal, breathable, not flashy
+
+Micro-controls only (no bulky buttons)
+
+Layout (Cerebral Console Signature)
+
+The Cerebral Console must visually feel like “the mind”:
+
+A central Cognitive Core panel (query + synthesis + output)
+
+Left rail: Inputs (dispatcher/responder/citizen streams, transcripts, alerts)
+
+Right rail: Outputs (recommended actions, routed guidance, reports, follow-ups)
+
+Bottom: Knowledge Growth (question tree, learning threads, citations, freshness)
+
+Trust & Ethics Cues (Non-Surveillance)
+
+Always display privacy state for citizen-origin information:
+
+Anonymous / Opted-in / Verified Partner
+
+No “targeting” language, no policing vibe
+
+Show patterns and risk windows, not “suspects”
+
+Maintain audit-friendly logs and transparency indicators.
+
+Final Output
+
+Deliver a polished, ultra-realistic Cerebral Console UI concept that:
+
+Looks and feels like MRSG’s flagship intelligence console
+
+Functions as the mind center for the spinal cord ecosystem
+
+Supports multilingual + audio interaction + structured reporting
+
+Builds knowledge through question expansion
+
+Produces prevention-first training and planning outputs
+
+Stays modular, governable, and lineage-protected for Shawn Moore and his descendants

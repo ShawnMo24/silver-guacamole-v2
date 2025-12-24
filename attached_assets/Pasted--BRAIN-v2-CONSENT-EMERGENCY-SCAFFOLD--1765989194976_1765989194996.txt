@@ -1,0 +1,116 @@
+// ============================
+// 🧠 BRAIN v2: CONSENT & EMERGENCY SCAFFOLD
+// ============================
+
+// 🔐 Check or set user consent
+function hasBrainConsent() {
+  return localStorage.getItem("brainV2Consent") === "true";
+}
+function setBrainConsent(value) {
+  localStorage.setItem("brainV2Consent", value ? "true" : "false");
+}
+
+// 🧠 Show consent modal on first run
+if (localStorage.getItem("brainV2Consent") === null) {
+  const modal = document.createElement("div");
+  modal.innerHTML = `
+    <div style="position:fixed;top:0;left:0;width:100%;height:100%;background:white;z-index:9999;padding:2rem;font-family:sans-serif;">
+      <h2>🛡️ Emergency Consent for Brain v2</h2>
+      <p>By enabling Brain v2, you allow audio & location use ONLY during life-threatening emergencies.</p>
+      <ul>
+        <li>✅ Only triggered if YOU press and hold the red button</li>
+        <li>✅ Stops with your unlock code ("MRSG")</li>
+        <li>❌ Brain v2 NEVER records without your control</li>
+      </ul>
+      <button id="brain-agree">Yes, Enable Brain v2 Emergency Mode</button>
+      <button id="brain-decline">No, I’ll Opt Out</button>
+    </div>
+  `;
+  document.body.appendChild(modal);
+
+  document.getElementById("brain-agree").onclick = () => {
+    setBrainConsent(true);
+    location.reload();
+  };
+  document.getElementById("brain-decline").onclick = () => {
+    setBrainConsent(false);
+    location.reload();
+  };
+}
+
+// ✅ Only run logic if Brain v2 is allowed
+if (hasBrainConsent()) {
+  const BrainV2State = {
+    active: false,
+    startedAt: null,
+    stoppedAt: null,
+    unlockCode: "MRSG",
+    adminOverrideCode: "ADMIN-MRSG",
+    batteryMode: "normal",
+    threatLevel: "unknown"
+  };
+
+  const BrainV2ThreatLexicon = [
+    "gun", "knife", "kill", "hurt", "help", "please",
+    "don’t hurt me", "he has", "she has"
+  ];
+
+  function analyzeBrainThreat(text) {
+    const hits = BrainV2ThreatLexicon.filter(word => text.toLowerCase().includes(word));
+    BrainV2State.threatLevel = hits.length ? "high" : "unknown";
+    return { detected: hits.length > 0, words: hits };
+  }
+
+  function snapshotBrainLocation() {
+    return {
+      latitude: null,
+      longitude: null,
+      accuracy: null,
+      capturedAt: new Date().toISOString()
+    };
+  }
+
+  function storeBrainEventLocally(event) {
+    const stored = JSON.parse(localStorage.getItem("brain-log") || "[]");
+    stored.push({ event, timestamp: new Date().toISOString() });
+    localStorage.setItem("brain-log", JSON.stringify(stored));
+  }
+
+  function enterBrainBatteryMode() {
+    BrainV2State.batteryMode = "low-power";
+  }
+
+  function stopBrainEmergency(code) {
+    if (
+      code === BrainV2State.unlockCode ||
+      code === BrainV2State.adminOverrideCode
+    ) {
+      BrainV2State.active = false;
+      BrainV2State.stoppedAt = Date.now();
+      BrainV2State.batteryMode = "normal";
+      location.reload();
+      return true;
+    }
+    return false;
+  }
+
+  // 🫣 Hidden activation — press & hold
+  function activateBrainEmergencySilently() {
+    BrainV2State.active = true;
+    BrainV2State.startedAt = Date.now();
+    document.body.style.background = "black";
+    document.body.innerHTML = "";
+    enterBrainBatteryMode();
+  }
+
+  // Simulate red button (hold)
+  let pressTimer;
+  window.addEventListener("mousedown", () => {
+    pressTimer = setTimeout(() => {
+      activateBrainEmergencySilently();
+    }, 3000);
+  });
+  window.addEventListener("mouseup", () => {
+    clearTimeout(pressTimer);
+  });
+}

@@ -1,0 +1,87 @@
+You are conducting a “Life Preservation Hardening Sprint” for the MRSG LPM Systems before public deployment.
+
+Non-negotiables
+
+This system is non-punitive, non-enforcement, informational only.
+
+It must never create false confidence that it is “911,” “dispatch,” or an official emergency service unless there is a verified integration.
+
+The user experience must reduce amygdala hijack risk (fight/flight/freeze), especially in the Critical 5-Minute Window and the first 90 Seconds to Tomorrow.
+
+Deliverables
+
+Produce these outputs:
+
+A) Launch Safety Gate (highest priority)
+
+Add a persistent “Demo / Not 911” boundary everywhere a user could misinterpret the system as emergency services.
+
+Ensure emergency UI includes a clear, calming instruction: “If you are in immediate danger, call 911 now.”
+
+Ensure the system never claims it “dispatched” anything unless there is a verified integration and confirmation loop.
+
+Acceptance test: A first-time user cannot reasonably conclude the app “is 911” or “replaces 911.”
+
+B) Trauma-Neuroscience Language Rewrite
+
+Replace escalation-triggering terms with stabilizing language:
+
+Replace “Threat Level” with “Support Urgency” (or equivalent non-threat labeling).
+
+Replace law-enforcement framing (“authorities,” “threat assessment protocols,” “units deployed”) with support coordination language aligned to SAFE/LEAPS.
+
+Ensure the first screen of the citizen emergency flow starts with co-regulation: short grounding prompts, simple choices, minimal cognitive load.
+
+Acceptance test: Language consistently reads like a calm external prefrontal cortex, not a command system.
+
+C) Data Minimization & Privacy-by-Default
+
+Create a privacy posture that matches life-preservation ethics:
+
+Define the minimum data needed for safety support.
+
+Ensure no raw transcripts, audio contents, or sensitive details are written to logs by default.
+
+Define retention rules (what is stored, for how long, and who can access it).
+
+Ensure consent is clear, revocable, and not buried.
+
+Acceptance test: If logs were leaked, they do not contain sensitive narrative content.
+
+D) Role Separation & Accountability
+
+Confirm citizen, responder, dispatcher, and admin views are strictly separated.
+
+Define “who can change what” and ensure transitions are traceable (audit trail: what changed, when, and by which role).
+
+Add a “demo mode” indicator and ensure simulated incidents cannot be mistaken as real.
+
+Acceptance test: A citizen cannot access responder-only data; status changes are attributable.
+
+E) Public-Facing Safety Content & Disclosures
+
+Add a simple public “How this preserves life” section:
+
+Recognize early cues
+
+Relate to lower alarm
+
+Redirect to break the loop
+
+Refer for stability
+
+Retain through follow-up
+
+Add plain disclosures: not medical care, not law enforcement, not a substitute for emergency services.
+
+Acceptance test: A policymaker can read one page and understand exactly what this is—and what it is not.
+
+F) Deployment Hygiene (release readiness)
+
+Remove developer metadata and local tooling artifacts from the deployment package (anything not required for production).
+
+Ensure environment secrets are never committed or bundled.
+
+Ensure the public build does not expose debug artifacts.
+
+Acceptance test: The deployed build contains only what’s required to run safely.
